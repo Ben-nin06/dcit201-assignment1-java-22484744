@@ -1,5 +1,5 @@
 public class WalletTest {
-    // Name: BENJAMIN BENNIN
+// Name: BENJAMIN BENNIN
 // Student ID: 22484744
 // Question 1: Encapsulation
 
