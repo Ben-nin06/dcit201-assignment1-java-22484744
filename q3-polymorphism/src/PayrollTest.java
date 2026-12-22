@@ -2,7 +2,7 @@
 // Student ID: 22484744
 // Question: 3 - Polymorphism
 
-public class EmployeeTest {
+public class PayrollTest {
 
     public static void main(String[] args) {
 
