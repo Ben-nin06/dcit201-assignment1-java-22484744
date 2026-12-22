@@ -27,12 +27,10 @@ public class PayrollTest {
         };
 
         System.out.println("EMPLOYEE PAYROLL SYSTEM");
-        System.out.println("========================");
 
         for (Employee employee : employees) {
             System.out.println(employee);
             System.out.println(Payroll.describe(employee));
-            System.out.println("--------------------------------");
         }
 
         System.out.printf("Total Payroll: GHS %.2f%n",

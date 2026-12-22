@@ -436,7 +436,9 @@ Schedulable is an interface because scheduling is a capability that can be imple
 
 
 
-AI Tool Usage Statement
+AI TOOL USAGE STATEMENT
 
-I used AI(ChatGpt and Claude) to debug and understand why I sometimes encounter errors in my program and the type of errors.
+
+
+I used AI tools (ChatGPT and Claude) as learning and debugging assistants while working on this assignment. They helped me identify and correct programming errors, and understand why certain errors occurred.
 
